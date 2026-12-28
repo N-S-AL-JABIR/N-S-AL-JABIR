@@ -74,3 +74,7 @@
   <br /><br />
   <b>Open to engineering roles in embedded systems, electronics and automation.</b>
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=n-s-al-jabir&amp;label=Profile%20views&amp;color=5fb2f7&amp;style=for-the-badge" alt="Profile view count" />
+</p>
